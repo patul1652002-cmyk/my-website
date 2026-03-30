@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Free Recharge Offer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+.box {
+  margin-top: 100px;
+}
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.bar {
+  width: 80%;
+  height: 20px;
+  background: grey;
+  margin: auto;
+  border-radius: 10px;
+}
+.fill {
+  height: 100%;
+  width: 0%;
+  background: lime;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>🎁 Free Recharge ₹500</h2>
+
+<div class="bar">
+<div class="fill" id="progress"></div>
+</div>
+
+<p id="text">Click below to verify</p>
+
+<button onclick="go()">Unlock Now</button>
+</div>
+
+<script>
+let width = 0;
+setInterval(() => {
+  if(width < 100){
+    width++;
+    document.getElementById("progress").style.width = width + "%";
+  }
+}, 50);
+
+function go(){
+  window.location.href = "PASTE_YOUR_LOCKER_LINK_HERE";
+}
+</script>
+
+</body>
+</html>
